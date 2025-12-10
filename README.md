@@ -1,16 +1,28 @@
-# dog_animation_app
+# GAJICO Animation Project 🐶
 
-gajicoアニメーションをFlutterで動かす。
+<p align="center">
+  <img src="assets/gajico.png" width="300" alt="GAJICO Logo">
+</p>
 
-## Getting Started
+## 📝 概要 (Overview)
 
-This project is a starting point for a Flutter application.
+このプロジェクトは、青い犬のオリジナルキャラクター **「GAJICO」** をアニメーションで動かすためのリポジトリです。
 
-A few resources to get you started if this is your first Flutter project:
+静止画のキャラクターに動きを吹き込み、アプリケーション内で生き生きと表現することを目的としています。
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+## 🎯 ゴール (Goal)
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+主な目標は以下の通りです：
+
+* **Lottie** を使用して、軽量かつ高品質なベクターアニメーションを作成する。
+* 作成したアニメーション（JSONファイル）を **Flutter** アプリケーション上に実装し、スムーズに動作させる。
+
+## 🛠️ 使用技術 (Tech Stack)
+
+* **Framework:** Flutter
+* **Animation Library:** [lottie](https://pub.dev/packages/lottie) (lottie_flutter)
+* **Design/Animation Tools:** Figma, LottieLab / Adobe After Effects
+
+## 📂 ディレクトリ構成 (Assets)
+
+Lottieファイル（.json）は以下のディレクトリで管理しています。
